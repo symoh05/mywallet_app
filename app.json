@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "MyWallet",
+    "slug": "MyWallet",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo.png",
+    "scheme": "mywallet",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.mywallet"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#fff8e5",
+        "foregroundImage": "./assets/images/logo.png"
+      },
+      "package": "com.yourname.mywallet"
+    },
+    "web": {
+      "favicon": "./assets/images/logo.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d34f9830-bc04-488a-a49e-d7e95b999c76"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/d34f9830-bc04-488a-a49e-d7e95b999c76"
+    }
+  }
+}
